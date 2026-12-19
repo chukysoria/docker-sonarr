@@ -23,7 +23,7 @@ RUN \
   echo "**** install packages ****" && \
   apk add --no-cache \
     icu-libs=78.3-r0 \
-    sqlite-libs=3.54.1-r0 \
+    sqlite-libs>=3.54.1-r0 \
     xmlstarlet=1.7.0-r0 && \
   echo "**** install sonarr ****" && \
   mkdir -p /app/sonarr/bin && \
